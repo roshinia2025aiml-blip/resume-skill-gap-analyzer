@@ -1,0 +1,63 @@
+{
+  "technical_skills": {
+    "Python": ["python", "py", "python3", "python 3"],
+    "Machine Learning": ["machine learning", "ml", "statistical learning", "predictive modeling"],
+    "Deep Learning": ["deep learning", "dl", "neural networks", "dnn", "ann", "cnn", "rnn", "transformers"],
+    "Natural Language Processing": ["natural language processing", "nlp", "text mining", "llm", "large language models", "spacy", "nltk", "bert"],
+    "Computer Vision": ["computer vision", "cv", "image processing", "opencv", "yolo"],
+    "Data Science": ["data science", "ds", "data analysis", "exploratory data analysis", "eda"],
+    "SQL": ["sql", "mysql", "postgresql", "postgres", "sqlite", "tsql", "plsql"],
+    "NoSQL": ["nosql", "mongodb", "mongo", "cassandra", "dynamodb", "redis"],
+    "Data Engineering": ["data engineering", "etl", "data pipeline", "data warehousing", "spark", "hadoop"],
+    "Cloud Computing": ["cloud computing", "cloud infrastructure", "cloud native"],
+    "Google Cloud Platform": ["google cloud platform", "gcp", "google cloud", "bigquery", "vertex ai"],
+    "Amazon Web Services": ["amazon web services", "aws", "s3", "ec2", "sagemaker", "lambda"],
+    "Microsoft Azure": ["microsoft azure", "azure", "azure ml", "synapse"],
+    "REST API": ["rest api", "restful api", "rest", "fastapi", "flask", "django"],
+    "GraphQL": ["graphql"],
+    "Microservices": ["microservices", "microservice architecture", "distributed systems"],
+    "CI/CD": ["ci/cd", "continuous integration", "continuous deployment", "github actions", "jenkins"],
+    "DevOps": ["devops", "infrastructure as code", "terraform", "ansible"],
+    "Containerization": ["containerization", "docker", "containers"],
+    "Kubernetes": ["kubernetes", "k8s", "kubectl"],
+    "JavaScript": ["javascript", "js", "es6"],
+    "TypeScript": ["typescript", "ts"],
+    "React": ["react", "react.js", "reactjs", "next.js", "nextjs"],
+    "Node.js": ["node.js", "nodejs", "node"],
+    "HTML/CSS": ["html", "html5", "css", "css3", "tailwind", "bootstrap"],
+    "Git": ["git", "github", "gitlab", "version control"],
+    "Agile/Scrum": ["agile", "scrum", "kanban", "sprint planning", "jira"]
+  },
+  "frameworks_and_tools": {
+    "PyTorch": ["pytorch", "torch"],
+    "TensorFlow": ["tensorflow", "tf", "keras"],
+    "Scikit-Learn": ["scikit-learn", "sklearn"],
+    "XGBoost": ["xgboost", "xgb"],
+    "LightGBM": ["lightgbm", "lgb"],
+    "Pandas": ["pandas"],
+    "NumPy": ["numpy"],
+    "Matplotlib/Seaborn": ["matplotlib", "seaborn", "plotly"],
+    "Streamlit": ["streamlit"],
+    "Gradio": ["gradio"],
+    "Mlflow": ["mlflow"],
+    "DVC": ["dvc", "data version control"],
+    "Docker": ["docker", "docker-compose"],
+    "Linux": ["linux", "bash", "shell scripting", "ubuntu"]
+  },
+  "soft_skills": {
+    "Communication": ["communication", "verbal communication", "written communication", "presentation skills"],
+    "Problem Solving": ["problem solving", "analytical thinking", "critical thinking", "troubleshooting"],
+    "Teamwork & Collaboration": ["teamwork", "collaboration", "cross-functional collaboration", "team player"],
+    "Leadership": ["leadership", "mentorship", "team lead", "managing teams", "project management"],
+    "Adaptability": ["adaptability", "fast learner", "agile mindset", "flexibility"],
+    "Time Management": ["time management", "prioritization", "multitasking", "deadline driven"]
+  },
+  "certifications": {
+    "AWS Certified Solutions Architect": ["aws certified solutions architect", "aws architect"],
+    "AWS Machine Learning Specialty": ["aws machine learning specialty", "aws ml specialty"],
+    "GCP Professional Data Engineer": ["gcp professional data engineer", "gcp data engineer"],
+    "GCP Professional Machine Learning Engineer": ["gcp professional machine learning engineer", "gcp ml engineer"],
+    "TensorFlow Developer Certificate": ["tensorflow developer certificate"],
+    "Certified Kubernetes Administrator": ["certified kubernetes administrator", "cka"]
+  }
+}
